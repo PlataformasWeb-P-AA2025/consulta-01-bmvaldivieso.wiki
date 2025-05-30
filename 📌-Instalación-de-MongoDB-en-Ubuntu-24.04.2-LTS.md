@@ -1,5 +1,3 @@
-# 📌 Instalación de MongoDB en Ubuntu 24.04.2 LTS  
-
 ## 🛠 Requisitos previos  
 Antes de comenzar, asegúrate de tener:  
 ✅ Un sistema **Ubuntu** actualizado.  
