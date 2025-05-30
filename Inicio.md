@@ -1,1 +1,2 @@
-Welcome to the consulta-01-bmvaldivieso wiki!
+[Ir a la Wiki](https://github.com/tu-repositorio/wiki)
+
